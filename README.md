@@ -1,15 +1,74 @@
-# 💫 About Me:
-👋 Hi, I’m @Thiruvel-AP, I am a Data Scientist/AI Engineer<br>👀 I’m interested in SCIENCE, TECHNOLOGY, ENGINEERING & MATHEMATICS.<br>🌱 I am working with Generative AI, AI agents, Agentic AI, Machine Learning, Data Modelling, Deep Learnings.<br>💞️ I’m learning stuffs in qunatum computing with AI to solve and improve the solutions for the existing problems in STEM<br>🧑‍💻 Hands on projects in ML & DL, AI Agents, Agentic AI Systems. <br>📫 Team collaborate and Problem solving. <br> 💬 Let’s build intelligent systems that scale for the better world.
+# Thiruvel Andagurunathan Pandian
 
+**MSc Data Science · University of Bristol** &nbsp;|&nbsp; Data Scientist & AI Engineer
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Thiruvel Andagurunathan Pandian) 
+Bridging ML research and production systems — from **multi-omics GNN pipelines** for drug target prediction, to **real-time agentic AI** architectures and **financial time series** forecasting. I build end-to-end: model theory → training → API → deployment.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Thiruvel-AP&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Thiruvel-AP&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Thiruvel-AP&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Open to UK-based roles in:**
+- 🔬 **Healthcare AI & Omics Research** — GNN, multi-omics integration, biomarker & target discovery
+- ⚙️ **AI / LLM Engineering** — agentic systems, MCP pipelines, real-time ML APIs
+- 💹 **Finance & Quantitative Analysis** — LSTM, time series modelling, risk & churn prediction
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+📍 Bristol, UK &nbsp;·&nbsp; **Eligible for Skilled Worker Visa sponsorship** &nbsp;·&nbsp; Open to roles across UK
+
+---
+
+## 🏗️ Featured Experiences
+
+### 1 · Multi-Omics GNN Pipeline for Drug Target Prediction &nbsp;`Healthcare AI / Omics`
+**MSc Research · University of Bristol** &nbsp;|&nbsp; PyTorch · GAT · ANOVA · z-score normalisation
+
+> 3-stage Graph Neural Network architecture integrating genomics, transcriptomics & proteomics for disease-association ranking — no knowledge graph dependency.
+
+- **Sub-Pipeline 1** — Learnable adjacency matrix via scaled dot-product attention (separate Q/K weight matrices + soft thresholding); purely data-driven graph topology from multi-omics feature correlations
+- **Sub-Pipeline 2** — Per-omics GAT₁ transformation → multi-head GAT₂ with sparse adjacency masking
+- **Sub-Pipeline 3** — Per-node MLP classifier outputting ranked disease-association probabilities
+- Preprocessing: ANOVA feature selection, meta-data alignment, z-score normalisation across omics layers
+
+`PyTorch` `GAT` `GNN` `multi-omics` `bioinformatics` `drug target prediction`
+
+---
+
+### 2 · Agentic AI Systems — MCP Search Agent + Real-Time Voice AI &nbsp;`Technology / LLM Engineering`
+**[mcp_searchagent](https://github.com/Thiruvel-AP/mcp_searchagent) · agentic-friend** &nbsp;|&nbsp; Google ADK · LiteLLM · FastAPI · Docker · CUDA
+
+> Production-grade agentic pipelines — LLM agents querying external tools via Model Context Protocol, and a full-duplex real-time voice assistant with barge-in support.
+
+- **MCP Search Agent** — GPT-OSS-20B LLM querying external search providers via Model Context Protocol; structured results persisted to PostgreSQL; provider-agnostic and modular
+- **Real-time Voice AI** — Rolling VAD state machine (partial/final flush modes in faster-whisper), TTS on `facebook/mms-tts-eng` with CUDA float16 warm-up, end-to-end barge-in over WebSocket
+- **Agentic Automation Platform** *(WIP)* — Manager Agent coordinating dual pipelines (job scraping + application) over Google ADK + LiteLLM + local Ollama; fully configurable via single user JSON
+
+`Google ADK` `LiteLLM` `MCP` `FastAPI` `WebSocket` `CUDA` `Docker` `Ollama`
+
+---
+
+### 3 · Financial ML — Time Series Forecasting & Churn Prediction &nbsp;`Finance / Quantitative Analysis`
+**[BitcoinForecasting](https://github.com/Thiruvel-AP/BitcoinForecasting) · [Banking-Customer-Churn-Prediction](https://github.com/Thiruvel-AP/Banking-Customer-Churn-Prediction)** &nbsp;|&nbsp; LSTM · R · TensorFlow · Python
+
+> Sequence modelling on financial price signals and classification pipelines for customer behaviour — covering both price forecasting and retention analytics.
+
+- **Bitcoin OHLCV Forecasting** — LSTM trained on Open/High/Low/Volume data; cyclic date encoding for temporal periodicity; supervised sequence generation predicting Open and Close prices
+- **Customer Churn Prediction (R)** — End-to-end ML pipeline: feature engineering, class imbalance handling, model selection and comparison, threshold optimisation for banking retention strategy
+- Methods applied: sliding window construction, temporal cross-validation, lag feature engineering, probability calibration
+
+`LSTM` `TensorFlow` `R` `time series` `OHLCV` `churn modelling` `sequence generation`
+
+---
+
+## 💻 Core Stack
+
+| Layer | Tools |
+|---|---|
+| **ML / DL** | PyTorch · TensorFlow · scikit-learn · GAT · GNN · LSTM |
+| **Agentic AI** | Google ADK · LiteLLM · MCP · Ollama · LangChain |
+| **MLOps** | Docker · CUDA · FastAPI · REST APIs · Git · Kubernetes |
+| **Data Engineering** | NumPy · Pandas · Apache Spark · PostgreSQL · MongoDB |
+| **Languages** | Python · R · TypeScript · JavaScript · LaTeX |
+
+---
+
+## 🌐 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Thiruvel-AP)
+
+💬 *Let's build intelligent systems that solve real problems in healthcare, finance, and beyond.*
