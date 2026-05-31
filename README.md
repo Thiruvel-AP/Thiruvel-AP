@@ -1,6 +1,6 @@
-# Thiruvel Andagurunathan Pandian
+# THIRUVEL ANDAGURUNATHAN PANDIAN
 
-**MSc Data Science · University of Bristol** &nbsp;|&nbsp; Data Scientist & AI Engineer
+**Data Scientist** &nbsp;|&nbsp;
 
 Bridging ML research and production systems  from **multi-omics GNN pipelines** for drug target prediction, to **real-time agentic AI** architectures and **financial time series** forecasting. I build end-to-end: model theory → training → API → deployment.
 
