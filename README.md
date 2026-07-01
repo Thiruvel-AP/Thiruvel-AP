@@ -4,13 +4,6 @@
 
 Bridging ML research and production systems  from **multi-omics GNN pipelines** for drug target prediction, to **real-time agentic AI** architectures and **financial time series** forecasting. I build end-to-end: model theory → training → API → deployment.
 
-**Open to UK-based roles in:**
-- 🔬 **Healthcare AI & Omics Research**: GNN, multi-omics integration, biomarker & target discovery
-- ⚙️ **AI / LLM Engineering**:  agentic systems, MCP pipelines, real-time ML APIs
-- 💹 **Finance & Quantitative Analysis**:  LSTM, time series modelling, risk & churn prediction
-
-📍 Bristol, UK &nbsp;·&nbsp; **Eligible for Skilled Worker Visa sponsorship** &nbsp;·&nbsp; Open to roles across UK
-
 ---
 
 ## 🏗️ Featured Experiences
