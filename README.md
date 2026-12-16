@@ -1,67 +1,43 @@
-# THIRUVEL ANDAGURUNATHAN PANDIAN
+# Hi, I'm Thiruvel
 
-**Data Scientist** &nbsp;|&nbsp; **AI Engineer**
+**I test AI before people rely on it.**
 
-Bridging ML research and production systems  from **multi-omics GNN pipelines** for drug target prediction, to **real-time agentic AI** architectures and **financial time series** forecasting. I build end-to-end: model theory → training → API → deployment.
+I'm a data scientist in Bristol, UK, with an MSc in Data Science (Merit) from the University of Bristol. I build machine learning and generative AI systems in Python and SQL, then look for where they break.
 
----
+## Projects, and what testing showed
 
-## 🏗️ Featured Experiences
+| Project | Result | What I learned |
+|---|---|---|
+| [Fine-tuning Llama 3.1 8B](https://github.com/Thiruvel-AP/llama3-8b-qlora-math-t4) | Correct maths answers up from 16.2% to 27.3% on 99 unseen problems | Most of the gain came from finishing answers, not better reasoning |
+| [Cancer cell-line graph](https://github.com/Thiruvel-AP/GTAI-GraphPOC) | 1,399 cell lines and 16,385 genes linked from 14 public data files | The models overfit: 0.807 in training, 0.545 on unseen data |
+| [Airline ticket analysis](https://github.com/Thiruvel-AP/TextAnalytics) | Team project of five, graded 79/100 | Repeated template wording stopped tickets grouping by topic |
+| [Bank customer churn](https://github.com/Thiruvel-AP/Banking-Customer-Churn-Prediction) | XGBoost model in R, tuned in two rounds | Uneven groups need a fairer score than accuracy |
+| [Voice assistant](https://github.com/Thiruvel-AP/adk_multi-agent) | You can interrupt it mid-sentence | To be interruptible, it has to listen and speak at the same time |
 
-### 1 · Multi-Omics GNN Pipeline for Drug Target Prediction &nbsp;`Healthcare AI / Omics`
-**MSc Research · University of Bristol** &nbsp;|&nbsp; PyTorch · GAT · ANOVA · z-score normalisation
+## Experience
 
-> 3-stage Graph Neural Network architecture integrating genomics, transcriptomics & proteomics for disease-association ranking  no knowledge graph dependency.
+**Data Scientist, MSc dissertation project (AstraZeneca-affiliated)**, University of Bristol, May to Sep 2026  
+Built and tested an AI assistant for cancer-research data in a team of four, with 67 automated tests at three levels.
 
-- **Sub-Pipeline 1**:  Learnable adjacency matrix via scaled dot-product attention (separate Q/K weight matrices + soft thresholding); purely data-driven graph topology from multi-omics feature correlations
-- **Sub-Pipeline 2**:  Per-omics GAT₁ transformation → multi-head GAT₂ with sparse adjacency masking
-- **Sub-Pipeline 3**:  Per-node MLP classifier outputting ranked disease-association probabilities
-- Preprocessing: ANOVA feature selection, meta-data alignment, z-score normalisation across omics layers
+**Data Scientist (internship)**, 180 Degrees Consulting Bristol, Sep to Dec 2025  
+Led the design in a five-person team. The client's server is now in live use.
 
-`PyTorch` `GAT` `GNN` `multi-omics` `bioinformatics` `drug target prediction`
+**AI Engineer (freelance)**, Jan to Aug 2025  
+Built machine learning and AI tools for a private client, and advised against a forecaster that gave too many false signals.
 
----
+**Software Development Engineer**, Avasoft, Jan 2023 to Sep 2024 (trainee until May 2023)  
+Connected live stock prices and bank accounts to a finance app built for 10,000+ employees.
 
-### 2 · Agentic AI Systems  MCP Search Agent + Real-Time Voice AI &nbsp;`Technology / LLM Engineering`
-**[mcp_searchagent](https://github.com/Thiruvel-AP/mcp_searchagent) · agentic-friend** &nbsp;|&nbsp; Google ADK · LiteLLM · FastAPI · Docker · CUDA
+## What I care about
 
-> Production-grade agentic pipelines  LLM agents querying external tools via Model Context Protocol, and a full-duplex real-time voice assistant with barge-in support.
+- **Honest results:** I report what didn't work as clearly as what did.
+- **Safe when things fail:** I plan for the day a tool or data source goes down.
+- **Simple first:** I use the smallest solution that solves the problem.
 
-- **MCP Search Agent**  GPT-OSS-20B LLM querying external search providers via Model Context Protocol; structured results persisted to PostgreSQL; provider-agnostic and modular
-- **Real-time Voice AI**  Rolling VAD state machine (partial/final flush modes in faster-whisper), TTS on `facebook/mms-tts-eng` with CUDA float16 warm-up, end-to-end barge-in over WebSocket
-- **Agentic Automation Platform** *(WIP)*  Manager Agent coordinating dual pipelines (job scraping + application) over Google ADK + LiteLLM + local Ollama; fully configurable via single user JSON
+## Tools
 
-`Google ADK` `LiteLLM` `MCP` `FastAPI` `WebSocket` `CUDA` `Docker` `Ollama`
+Python, SQL, R, scikit-learn, XGBoost, PyTorch, TensorFlow, LangChain, MCP, Hugging Face, AWS, Docker, FastAPI, MLflow, pytest, GitHub Actions
 
----
+## Contact
 
-### 3 · Financial ML  Time Series Forecasting & Churn Prediction &nbsp;`Finance / Quantitative Analysis`
-**[BitcoinForecasting](https://github.com/Thiruvel-AP/BitcoinForecasting) · [Banking-Customer-Churn-Prediction](https://github.com/Thiruvel-AP/Banking-Customer-Churn-Prediction)** &nbsp;|&nbsp; LSTM · R · TensorFlow · Python
-
-> Sequence modelling on financial price signals and classification pipelines for customer behaviour  covering both price forecasting and retention analytics.
-
-- **Bitcoin OHLCV Forecasting**  LSTM trained on Open/High/Low/Volume data; cyclic date encoding for temporal periodicity; supervised sequence generation predicting Open and Close prices
-- **Customer Churn Prediction (R)**  End-to-end ML pipeline: feature engineering, class imbalance handling, model selection and comparison, threshold optimisation for banking retention strategy
-- Methods applied: sliding window construction, temporal cross-validation, lag feature engineering, probability calibration
-
-`LSTM` `TensorFlow` `R` `time series` `OHLCV` `churn modelling` `sequence generation`
-
----
-
-## 💻 Core Stack
-
-| Layer | Tools |
-|---|---|
-| **ML / DL** | PyTorch · TensorFlow · scikit-learn · GAT · GNN · LSTM |
-| **Agentic AI** | Google ADK · LiteLLM · MCP · Ollama · LangChain |
-| **MLOps** | Docker · CUDA · FastAPI · REST APIs · Git · Kubernetes |
-| **Data Engineering** | NumPy · Pandas · Apache Spark · PostgreSQL · MongoDB |
-| **Languages** | Python · R · TypeScript · JavaScript · LaTeX |
-
----
-
-## 🌐 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Thiruvel-AP)
-
-💬 *Let's build intelligent systems that solve real problems in healthcare, finance, and beyond.*
+[LinkedIn](https://www.linkedin.com/in/thiruvel-a-p/) | [Portfolio](https://thiruvel-ap.github.io/PersonalPortfolio/) | apthiruvel@gmail.com
