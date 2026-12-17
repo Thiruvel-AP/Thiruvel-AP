@@ -1,10 +1,10 @@
-# Hi, I'm Thiruvel
+# 👋 Hi, I'm Thiruvel
 
 **I test AI before people rely on it.**
 
 I'm a data scientist in Bristol, UK, with an MSc in Data Science (Merit) from the University of Bristol. I build machine learning and generative AI systems in Python and SQL, then look for where they break.
 
-## Projects, and what testing showed
+## 🧪 Projects, and what testing showed
 
 | Project | Result | What I learned |
 |---|---|---|
@@ -14,7 +14,7 @@ I'm a data scientist in Bristol, UK, with an MSc in Data Science (Merit) from th
 | [Bank customer churn](https://github.com/Thiruvel-AP/Banking-Customer-Churn-Prediction) | XGBoost model in R, tuned in two rounds | Uneven groups need a fairer score than accuracy |
 | [Voice assistant](https://github.com/Thiruvel-AP/adk_multi-agent) | You can interrupt it mid-sentence | To be interruptible, it has to listen and speak at the same time |
 
-## Experience
+## 💼 Experience
 
 **Data Scientist, MSc dissertation project (AstraZeneca-affiliated)**, University of Bristol, May to Sep 2026  
 Built and tested an AI assistant for cancer-research data in a team of four, with 67 automated tests at three levels.
@@ -28,16 +28,16 @@ Built machine learning and AI tools for a private client, and advised against a 
 **Software Development Engineer**, Avasoft, Jan 2023 to Sep 2024 (trainee until May 2023)  
 Connected live stock prices and bank accounts to a finance app built for 10,000+ employees.
 
-## What I care about
+## 🎯 What I care about
 
 - **Honest results:** I report what didn't work as clearly as what did.
 - **Safe when things fail:** I plan for the day a tool or data source goes down.
 - **Simple first:** I use the smallest solution that solves the problem.
 
-## Tools
+## 🛠️ Tools
 
 Python, SQL, R, scikit-learn, XGBoost, PyTorch, TensorFlow, LangChain, MCP, Hugging Face, AWS, Docker, FastAPI, MLflow, pytest, GitHub Actions
 
-## Contact
+## 📩 Contact
 
 [LinkedIn](https://www.linkedin.com/in/thiruvel-a-p/) | [Portfolio](https://thiruvel-ap.github.io/PersonalPortfolio/) | apthiruvel@gmail.com
